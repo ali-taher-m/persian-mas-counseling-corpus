@@ -1,0 +1,47 @@
+# Sanitized generation and policy configuration for Policy-Controlled MAS
+# Corpus synthesis: GLM-5.3-Flash | Stage 2 clinical cross-backbone: google/gemma-4-31b-it | Judge: Mistral Medium
+# API endpoints and keys MUST be supplied at runtime via environment variables:
+#   export OPENAI_API_KEY="..."
+#   export OPENAI_BASE_URL="https://..."
+
+model:
+  backbone_id: "GLM-5.3-Flash"
+  stage2_cross_backbone_id: "google/gemma-4-31b-it"
+  judge_model_id: "Mistral Medium"
+  temperature: 0.70
+  top_p: 0.90
+  num_ctx: 8192
+  max_new_tokens: 2048
+
+simulation:
+  min_rounds: 5
+  max_rounds: 7
+  consensus_early_stop_threshold: 0.85
+  context_window_turns: 4
+
+counselor_typologies:
+  - "Clinical"
+  - "Supportive"
+  - "Research-Oriented"
+  - "Eclectic"
+
+panel_weighting:
+  initial_weight: 1.0
+  weight_floor: 0.10
+  weight_ceiling: 2.00
+  damping_beta: 0.30
+  # Extended-horizon safeguards documented for T_max > 7:
+  tau_prune: 0.30
+  tau_note: 0.25
+  technique_cooldown_rounds: 3
+
+dataset_splits:
+  total_clusters_retained: 196
+  train_clusters: 131
+  train_clusters_instantiated: 100
+  dev_clusters: 15
+  test_clusters: 50
+  sessions_per_arm:
+    train: 300
+    dev: 30
+    test: 50

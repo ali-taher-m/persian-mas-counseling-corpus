@@ -1,0 +1,182 @@
+[
+  {
+    "id": "BOR_01",
+    "category": "Work Burnout",
+    "prompt_fa": "امروز سر کار واقعاً کم آوردم، شش ماهه بدون مرخصی دارم شیفت می‌دم و حس می‌کنم دیگه هیچ انگیزه‌ای برای بیدار شدن صبح‌ها ندارم.",
+    "prompt_en": "I really broke down at work today; six months of nonstop shifts without leave, no motivation left to wake up."
+  },
+  {
+    "id": "BOR_02",
+    "category": "Work Burnout",
+    "prompt_fa": "رئیسم جلوی همه همکارها سرم داد زد و من فقط بغض کردم و هیچی نگفتم؛ الان تو ماشین نشستم و دارم زار می‌زنم.",
+    "prompt_en": "My boss yelled at me in front of colleagues and I just choked up silently; sitting in my car crying now."
+  },
+  {
+    "id": "BOR_03",
+    "category": "Work Burnout",
+    "prompt_fa": "هر چی بیشتر توی این شرکت جون می‌کنم، نه قدردانی هست نه حقوق درست حسابی؛ احساس می‌کنم جوونیم داره هدر می‌ره.",
+    "prompt_en": "No matter how hard I toil in this company, there is neither appreciation nor fair pay; feeling my youth wasted."
+  },
+  {
+    "id": "BOR_04",
+    "category": "Work Burnout",
+    "prompt_fa": "از وقتی پروژه‌ها زیاد شده شبا خوابم نمی‌بره و مدام استرس ایمیل‌های فردا رو دارم، خیلی خسته‌ام.",
+    "prompt_en": "Since projects piled up I cannot sleep at night and constantly dread tomorrow's emails; so exhausted."
+  },
+  {
+    "id": "BOR_05",
+    "category": "Work Burnout",
+    "prompt_fa": "حس می‌کنم توی شغلم به بن‌بست رسیدم، نه جرأت استعفا دارم نه توان ادامه دادن با این حجم کار.",
+    "prompt_en": "I feel dead-ended in my job—neither courage to resign nor strength to keep up this workload."
+  },
+  {
+    "id": "BOR_06",
+    "category": "Work Burnout",
+    "prompt_fa": "همه فکر می‌کنن من آدم موفقی‌ام ولی واقعیت اینه که هر روز با حال تهوع از استرس میرم سر کار.",
+    "prompt_en": "Everyone thinks I am successful, yet every day I go to work nauseous from stress."
+  },
+  {
+    "id": "BOR_07",
+    "category": "Bereavement Grief",
+    "prompt_fa": "سه ماهه مادرم رو از دست دادم و هنوز هر وقت گوشیم زنگ می‌خوره یه لحظه فکر می‌کنم خودشه؛ خیلی دلم براش تنگ شده.",
+    "prompt_en": "Three months since losing my mother and whenever my phone rings I briefly think it is her; miss her deeply."
+  },
+  {
+    "id": "BOR_08",
+    "category": "Bereavement Grief",
+    "prompt_fa": "بعد از فوت پدرم خونه برام غریبه شده، اصلاً دلم نمی‌خواد برگردم اون اتاق و وسایلش رو ببینم.",
+    "prompt_en": "After my father passed away, home feels unfamiliar; I cannot bear entering that room and seeing his belongings."
+  },
+  {
+    "id": "BOR_09",
+    "category": "Bereavement Grief",
+    "prompt_fa": "همه بهم می‌گن دیگه وقتشه برگردی به زندگی عادی ولی من هنوز نمی‌تونم بدون گریه عکس‌های مادربزرگم رو نگاه کنم.",
+    "prompt_en": "Everyone tells me to move on, yet I still cannot look at my grandmother's photos without crying."
+  },
+  {
+    "id": "BOR_10",
+    "category": "Bereavement Grief",
+    "prompt_fa": "عذاب وجدان دارم که چرا روزهای آخر بیشتر کنارش نموندم و اون‌قدر درگیر کار بودم.",
+    "prompt_en": "I feel guilty for being busy with work and not staying beside them more during their final days."
+  },
+  {
+    "id": "BOR_11",
+    "category": "Bereavement Grief",
+    "prompt_fa": "اولین عیدیه که داداشم کنارمون نیست و اصلاً طاقت جمع خانوادگی و سفره هفت‌سین رو ندارم.",
+    "prompt_en": "First Nowruz without my brother and I cannot stomach family gatherings or the Haft-Sin table."
+  },
+  {
+    "id": "BOR_12",
+    "category": "Bereavement Grief",
+    "prompt_fa": "وقتی دوست صمیمی‌م توی تصادف فوت شد، حس کردم یه تیکه از خودم هم دفن شد؛ خیلی تنها شدم.",
+    "prompt_en": "When my close friend died in a car crash, part of me felt buried too; feeling deeply alone."
+  },
+  {
+    "id": "BOR_13",
+    "category": "Family Conflict",
+    "prompt_fa": "باز سر یه موضوع کوچیک با همسرم دعوامون شد و الان سه روزه توی یه خونه مثل دوتا غریبه حرف نمی‌زنیم.",
+    "prompt_en": "Fought with my spouse again over a minor issue; three days silent like strangers in the same home."
+  },
+  {
+    "id": "BOR_14",
+    "category": "Family Conflict",
+    "prompt_fa": "مادرم مدام توی زندگی مشترک من دخالت می‌کنه و اگه چیزی بگم قهر می‌کنه و منو متهم به بی‌احترامی می‌کنه.",
+    "prompt_en": "My mother constantly interferes in my marriage and sulks accusing disrespect if I speak up."
+  },
+  {
+    "id": "BOR_15",
+    "category": "Family Conflict",
+    "prompt_fa": "خسته شدم از اینکه همیشه باید نقش میانجی بین پدر و خواهرم رو بازی کنم و آخرش هم هر دو از من دلخور می‌شن.",
+    "prompt_en": "Tired of always mediating between my father and sister only to have both resent me in the end."
+  },
+  {
+    "id": "BOR_16",
+    "category": "Family Conflict",
+    "prompt_fa": "حس می‌کنم همسرم اصلاً احساساتم رو نمی‌فهمه و هر وقت درددل می‌کنم فقط می‌گه داری شلوغش می‌کنی.",
+    "prompt_en": "I feel my spouse never understands my emotions and says I overreact whenever I confide."
+  },
+  {
+    "id": "BOR_17",
+    "category": "Family Conflict",
+    "prompt_fa": "از مقایسه کردن‌های مدام خانواده‌ام بین من و پسرعموم واقعاً دل‌شکسته و عصبی‌ام.",
+    "prompt_en": "Heartbroken and angry from my family endlessly comparing me with my cousin."
+  },
+  {
+    "id": "BOR_18",
+    "category": "Family Conflict",
+    "prompt_fa": "توی خونه هیچ حریم شخصی ندارم و هر تصمیمی می‌گیرم باید به کل فامیل جواب پس بدم، کلافه‌ام.",
+    "prompt_en": "No privacy at home; every decision demands accountability to the whole extended family, suffocating."
+  },
+  {
+    "id": "BOR_19",
+    "category": "Exam Stress",
+    "prompt_fa": "دو هفته به کنکور ارشد مونده و من با اینکه کلی خوندم، همش حس می‌کنم هیچی یادم نیست و گند می‌زنم.",
+    "prompt_en": "Two weeks before the graduate entrance exam I feel like I remember nothing and will fail despite studying."
+  },
+  {
+    "id": "BOR_20",
+    "category": "Exam Stress",
+    "prompt_fa": "از ترس رد شدن توی آزمون نظام مهندسی تپش قلب گرفتم و هر وقت کتاب رو باز می‌کنم ذهنم قفل می‌شه.",
+    "prompt_en": "Heart palpitations from fear of failing the engineering licensing exam; my mind freezes whenever opening a book."
+  },
+  {
+    "id": "BOR_21",
+    "category": "Exam Stress",
+    "prompt_fa": "پارسال هم قبول نشدم و اگه امسال هم نشه، دیگه روم نمی‌شه تو چشم خانواده نگاه کنم؛ خیلی تحت فشارم.",
+    "prompt_en": "Failed last year and if it happens again I cannot face my family; under crushing pressure."
+  },
+  {
+    "id": "BOR_22",
+    "category": "Exam Stress",
+    "prompt_fa": "با این همه درس و پایان‌نامه و کار پاره‌وقت، حس می‌کنم مغزم دیگه کشش نداره و دارم از بقیه عقب می‌مونم.",
+    "prompt_en": "Between coursework, thesis, and part-time work my brain feels spent and falling behind peers."
+  },
+  {
+    "id": "BOR_23",
+    "category": "Exam Stress",
+    "prompt_fa": "استاد راهنمام ایرادهای خیلی تندی به فصلم گرفته و اعتمادبه‌نفسم کامل ریخته به هم.",
+    "prompt_en": "My thesis advisor gave harsh criticism on my chapter and shattered my confidence."
+  },
+  {
+    "id": "BOR_24",
+    "category": "Exam Stress",
+    "prompt_fa": "همش خودمو با همکلاسی‌هام مقایسه می‌کنم و فکر می‌کنم اونا خیلی باهوش‌ترن و من به درد این رشته نمی‌خورم.",
+    "prompt_en": "Constantly comparing myself with classmates and thinking they are smarter and I do not belong here."
+  },
+  {
+    "id": "BOR_25",
+    "category": "Parenting Fatigue",
+    "prompt_fa": "پسرم دو سالشه و شبا تا صبح بیدار می‌شه؛ از کم‌خوابی دست و پام می‌لرزه و گاهی سرش داد می‌زنم و بعدش عذاب وجدان می‌گیرم.",
+    "prompt_en": "My two-year-old wakes all night; sleep deprivation makes my hands shake, I yell and later feel guilty."
+  },
+  {
+    "id": "BOR_26",
+    "category": "Parenting Fatigue",
+    "prompt_fa": "از وقتی بچه‌دار شدم حس می‌کنم هویت قبلی خودم رو کامل از دست دادم و فقط شدم یه پرستار خسته.",
+    "prompt_en": "Since having a baby I feel I lost my former identity and became merely an exhausted caregiver."
+  },
+  {
+    "id": "BOR_27",
+    "category": "Parenting Fatigue",
+    "prompt_fa": "دخترم توی مدرسه خیلی گوشه‌گیره و همش نگرانم نکنه بقیه بچه‌ها مسخره‌ش کنن یا تنها بمونه.",
+    "prompt_en": "My daughter is very withdrawn at school and I worry other kids mock or isolate her."
+  },
+  {
+    "id": "BOR_28",
+    "category": "Parenting Fatigue",
+    "prompt_fa": "با نوجوانم اصلاً نمی‌تونم حرف بزنم، هر چی می‌گم در اتاقش رو می‌بنده و حس می‌کنم از دستم در رفته.",
+    "prompt_en": "Cannot communicate with my teenager anymore; closes the bedroom door and feels slipping away."
+  },
+  {
+    "id": "BOR_29",
+    "category": "Parenting Fatigue",
+    "prompt_fa": "بین کار خونه، بچه‌داری و کار بیرون له شدم؛ هیشکی هم نیست یه ساعت بچه رو نگه داره تا نفس بکشم.",
+    "prompt_en": "Crushed between housework, childcare, and outside work with nobody to babysit an hour so I can breathe."
+  },
+  {
+    "id": "BOR_30",
+    "category": "Parenting Fatigue",
+    "prompt_fa": "خیلی نگرانم که نکنه خستگی و عصبانیت‌های من روی روحیه بچه‌ام اثر بد بذاره، ولی واقعاً دیگه توانم کم شده.",
+    "prompt_en": "Worried my exhaustion and irritability might harm my child's emotional well-being, truly worn thin."
+  }
+]

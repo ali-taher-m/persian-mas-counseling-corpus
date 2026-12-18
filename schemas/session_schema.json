@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PersianCounselingSession",
+  "type": "object",
+  "required": [
+    "session_key",
+    "session_id",
+    "arm",
+    "split",
+    "cluster_id",
+    "persona_id",
+    "client_persona",
+    "counselor_typology",
+    "seed",
+    "rounds",
+    "num_rounds",
+    "termination_reason"
+  ],
+  "properties": {
+    "session_key": {
+      "type": "string"
+    },
+    "session_id": {
+      "type": "string"
+    },
+    "arm": {
+      "type": "string",
+      "enum": [
+        "mas",
+        "baseline"
+      ]
+    },
+    "split": {
+      "type": "string",
+      "enum": [
+        "train",
+        "dev",
+        "test"
+      ]
+    },
+    "model_id": {
+      "type": "string",
+      "description": "Synthesis model identifier (GLM-5.3-Flash for the 760-session corpus; google/gemma-4-31b-it for Stage 2 clinical cross-backbone transcripts)"
+    },
+    "cluster_id": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "persona_id": {
+      "type": "string",
+      "pattern": "^P_[0-9]+$"
+    },
+    "client_persona": {
+      "type": "string"
+    },
+    "counselor_typology": {
+      "type": "string",
+      "enum": [
+        "Clinical",
+        "Supportive",
+        "Research-Oriented",
+        "Eclectic"
+      ]
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "num_rounds": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 7
+    },
+    "termination_reason": {
+      "type": "string",
+      "enum": [
+        "max_rounds_reached",
+        "consensus_early_stop"
+      ]
+    },
+    "total_tokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "wall_clock_sec": {
+      "type": "number",
+      "minimum": 0
+    },
+    "rounds": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 7,
+      "items": {
+        "$ref": "advisory_note_schema.json"
+      }
+    }
+  }
+}

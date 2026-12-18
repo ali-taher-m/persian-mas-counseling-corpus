@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CounselingRoundTrace",
+  "type": "object",
+  "required": [
+    "turn_index",
+    "policy_stage",
+    "client_utterance",
+    "counselor_response"
+  ],
+  "properties": {
+    "turn_index": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 7
+    },
+    "policy_stage": {
+      "type": "string",
+      "enum": [
+        "empathy_and_triage",
+        "clarification",
+        "reflection",
+        "technique_introduction",
+        "practice",
+        "consolidation",
+        "wrap_up",
+        "unconstrained"
+      ]
+    },
+    "selected_technique": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "client_utterance": {
+      "type": "string"
+    },
+    "counselor_response": {
+      "type": "string"
+    },
+    "turn_tokens": {
+      "type": "object"
+    },
+    "turn_latency_sec": {
+      "type": "number"
+    },
+    "agent_notes": {
+      "type": "object",
+      "properties": {
+        "suggester": {
+          "type": "string"
+        },
+        "critic": {
+          "type": "string"
+        },
+        "enricher": {
+          "type": "string"
+        }
+      }
+    },
+    "agent_weights_w": {
+      "type": "object",
+      "properties": {
+        "suggester": {
+          "type": "number"
+        },
+        "critic": {
+          "type": "number"
+        },
+        "enricher": {
+          "type": "number"
+        }
+      }
+    },
+    "agent_utilities_q": {
+      "type": "object",
+      "description": "Raw Persian TF-cosine similarity s_{t,i} in [0.0, 1.0] logged prior to Eq. (2) linear scaling q_{t,i} = 0.20 + 1.60 * s_{t,i}",
+      "properties": {
+        "suggester": {
+          "type": "number"
+        },
+        "critic": {
+          "type": "number"
+        },
+        "enricher": {
+          "type": "number"
+        }
+      }
+    },
+    "consensus_score": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    }
+  }
+}

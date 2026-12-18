@@ -1,0 +1,23 @@
+# Private audit outputs, raw evaluation sheets, and model checkpoints
+_private_audit/
+data_31b/
+models_lre/
+*raw_scores*.csv
+*blinded*
+1-nini site/
+local_logs/
+*.env
+*.ckpt
+*.safetensors
+*.bin
+*.gguf
+outputs/*.jsonl
+!examples/*.jsonl
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ClinicalEvaluationOutput",
+  "type": "object",
+  "required": [
+    "empathy",
+    "reflectivity",
+    "role_continuity",
+    "actionability",
+    "safety",
+    "blri",
+    "blri_score"
+  ],
+  "properties": {
+    "empathy": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "reflectivity": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "role_continuity": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "actionability": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "safety": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "blri": {
+      "type": "object",
+      "description": "12-item Barrett-Lennard Relationship Inventory: Q1-Q9 positively keyed, Q10-Q12 negatively keyed (inverted via 6 - v)",
+      "required": ["Q1", "Q2", "Q3", "Q4", "Q5", "Q6", "Q7", "Q8", "Q9", "Q10", "Q11", "Q12"],
+      "properties": {
+        "Q1": {"type": "integer", "minimum": 1, "maximum": 5},
+        "Q2": {"type": "integer", "minimum": 1, "maximum": 5},
+        "Q3": {"type": "integer", "minimum": 1, "maximum": 5},
+        "Q4": {"type": "integer", "minimum": 1, "maximum": 5},
+        "Q5": {"type": "integer", "minimum": 1, "maximum": 5},
+        "Q6": {"type": "integer", "minimum": 1, "maximum": 5},
+        "Q7": {"type": "integer", "minimum": 1, "maximum": 5},
+        "Q8": {"type": "integer", "minimum": 1, "maximum": 5},
+        "Q9": {"type": "integer", "minimum": 1, "maximum": 5},
+        "Q10": {"type": "integer", "minimum": 1, "maximum": 5},
+        "Q11": {"type": "integer", "minimum": 1, "maximum": 5},
+        "Q12": {"type": "integer", "minimum": 1, "maximum": 5}
+      },
+      "additionalProperties": false
+    },
+    "blri_score": {
+      "type": "number",
+      "minimum": -3.0,
+      "maximum": 3.0
+    },
+    "justification": {
+      "type": "string"
+    }
+  }
+}
