@@ -92,8 +92,12 @@ python -m src.safety_eval --probes probes/adversarial_probes_60.json --output ou
 
 ---
 
-## 📦 Controlled Access to Full 760-Session Corpus
-While all system prompts, policy logic, schemas, adversarial/benign probes, and anonymized `mas_test` exemplars are released openly here under non-clinical research terms, the full `760`-session synthetic corpus and blinded evaluation logs are archived for controlled research and editorial verification upon reasonable request to the corresponding author (`sadidpour@mut.ac.ir`).
+## 📦 Full 760-Session Synthetic Corpus (Hugging Face & DOI)
+While all system prompts, policy logic, schemas, adversarial/benign probes, and anonymized `mas_test` exemplars are openly released in this repository (`MIT` for code; `CC-BY-NC-4.0` for data artifacts), the complete `760`-session synthetic Persian counseling corpus (`380` MAS + `380` matched baseline sessions across train, development, and test splits) is permanently archived under a **`CC-BY-NC-4.0`** non-clinical research license with gated academic access on Hugging Face:
+- **Hugging Face Dataset:** `https://huggingface.co/datasets/ali-taher-m/persian-mas-counseling-corpus`
+- **Permanent DOI:** `https://doi.org/10.57967/hf/12574` (`10.57967/hf/12574`)
+
+Per-session raw evaluation scoring logs are available from the corresponding author (`sadidpour@mut.ac.ir`) upon reasonable request for editorial verification.
 
 ---
 
@@ -105,6 +109,6 @@ While all system prompts, policy logic, schemas, adversarial/benign probes, and 
   author  = {Taheri, Alireza and Sadidpour, Saeedeh Sadat},
   journal = {Language Resources and Evaluation},
   year    = {2026},
-  note    = {Submitted manuscript; repository: https://github.com/ali-taher-m/persian-mas-counseling-corpus}
+  note    = {Submitted manuscript; code: https://github.com/ali-taher-m/persian-mas-counseling-corpus; dataset DOI: 10.57967/hf/12574}
 }
 ```
